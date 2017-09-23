@@ -33,16 +33,23 @@ As a _neighborhood association leader_ I want to _view others' tickets_ so I can
 
 ## Internal 311 Groups
 ### Data Visualizations - Immediate Response
-As a _member of the 311 working group_ I want to _quickly segment and visualize data_ so I can _answer citizen questions about recent events._
+As a _member of the 311 working group_ I want to _quickly segment and visualize data_ so I can _answer citizen questions about recent events in a quickly-digestible format._
 
 ### Data Visualizations - Proactive Response
 As a _member of the 311 working group_  I want to _segment and visualize large-scale data_ so I can _provide information about long-term city projects to the public._
 
 ## 3rd-Party Researchers
 ### Segmentable Data for All Information
-### Data Visualizations
+As a _university researcher_ I want to _segment and download large-scale data_ so I can _analyze response types compared to other cities using 311._
+
+As a _newspaper reporter_ I want to _access data via an API_ so I can _publish my own map in relation to a story._
 
 ## Non-Internal Government Users
 ### Data About Constituents
+As a _city council member_ I want to _find data about my district_ so I can _develop policy based on 311-related needs._
+
 ### Data Visualizations - Immediate Response
+As a _executive branch worker_ I want to _quickly segment and visualize data_ so I can _answer citizen questions about recent events in a quickly-digestible format._
+
 ### Data Visualizations - Proactive Response
+As a _city council worker_  I want to _segment and visualize large-scale data_ so I can _provide information about long-term projects to citizens._
